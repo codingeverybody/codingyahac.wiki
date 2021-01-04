@@ -1,0 +1,1 @@
+* [[Java & Android] 효율적으로 시간 계산 하는 법 & 안드로이에도 이식하기](https://github.com/codingeverybody/codingyahac/issues/82)
